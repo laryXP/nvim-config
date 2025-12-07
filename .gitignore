@@ -1,0 +1,36 @@
+# 插件管理器 (lazy.nvim)
+/lazy/
+/plugin/
+/pack/
+
+# Neovim 自动生成文件
+*.swp
+*.swo
+*.swap
+*.viminfo
+
+# 缓存和会话文件
+.cache/
+sessions/
+
+# 编译产物 (如果有使用如 fennel 等)
+*.so
+*.dll
+*.o
+
+# 操作系统生成的文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 日志和临时文件
+*.log
+*.tmp
+temp/
+tmp/
+
+# 本地测试文件 (例如您项目中的 test.html)
+test.html
+
+# 本地或私有配置 (如果需要)
+# local.lua
